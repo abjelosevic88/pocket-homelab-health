@@ -72,6 +72,7 @@ Workout extras:
 - `POST /ai/recap {"range"}`, `POST /ai/ask {"question","range"}`, `GET /ai/status`, `GET /ai/models`.
 - `GET /export.json`, `GET /export.csv` (one row per day, one column per metric), `GET /backup` (admin).
 - `GET /pocket/portable` — Pocket Move can copy your health data out and bring it in (the exports above, `POST /import` and `POST /import/apple`), under the link scopes `move:export` and `move:import`.
+- `GET /pocket/records` — the listed fields only (`docs/records.md` in Pocket Core), for a reader that analyses such as Pocket Insights, under the link scope `pocket:records` (that route only): your daily number per measurement (`measurement`, id `<metric>:<date>`: metric, name, category, date, value, value2, min, max, n, unit), workouts (kind, name, times, duration, distance, energy, heart rate, climb, steps, the town it started in, source, device, effort, plan name, habit id), nights (times and stages in seconds, source, device) and goals. Never notes, routes or series, raw samples, medications, symptoms, ECGs, hearing tests or cycle tracking.
 
 ## Pocket Search, Pocket Day and Pocket Hub
 
